@@ -15,6 +15,7 @@ const TaskCard = ({ task }) => {
   const getPriorityColor = (priority) => {
     switch (priority) {
       case 'high': return '#dc3545';
+      
       case 'medium': return '#ffc107';
       case 'low': return '#28a745';
       default: return '#6c757d';
